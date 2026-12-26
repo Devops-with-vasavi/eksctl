@@ -11,6 +11,6 @@ managedNodeGroups:               # Starts the list of EKS-managed worker groups
     instanceTypes: ["c3.large","c4.large","c5.large","c5d.large","c5n.large","c5a.large"]      # Each node has 2 vCPUs and 4 GiB of memory
     desiredCapacity: 2           # Start with 2 nodes
     spot: true                   
-    minSize: 1                   # Never scale below 1 node
-    maxSize: 3                   # Never scale above 3 nodes
-    volumeSize: 20               # Give each node a 20 GiB disk
+    # minSize: 1                   # Never scale below 1 node
+    # maxSize: 3                   # Never scale above 3 nodes
+    # volumeSize: 20               # Give each node a 20 GiB disk
